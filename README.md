@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/0455-assign-cookies/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1096-brace-expansion-ii](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
