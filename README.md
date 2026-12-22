@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [3524-find-x-value-of-array-i](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/3525-find-x-value-of-array-ii/) | Hard |
+| [3536-maximum-product-of-two-digits](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/0455-assign-cookies/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
+| [3536-maximum-product-of-two-digits](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SyamSundarKumarMadanapalli/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
